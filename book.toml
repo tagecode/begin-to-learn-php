@@ -1,0 +1,9 @@
+[book]
+authors = ["TageCode", "tagecode@hotmail.com"]
+language = "zh"
+src = "src"
+title = "Begin to learn PHP."
+
+[output.html]
+default-theme = "Rust"
+preferred-dark-theme = "Ayu"
